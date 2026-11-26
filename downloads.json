@@ -1,0 +1,14 @@
+{
+  "version": "0.1.1",
+  "platforms": {
+    "macArm": {
+      "version": "0.1.1",
+      "url": "https://github.com/Muhammadblinblebla/daniel/releases/download/v0.1.1/Daniel-0.1.1-arm64.zip",
+      "fileName": "Daniel-0.1.1-arm64.zip",
+      "sizeBytes": 128573762,
+      "sha256": "b907c4972aa576b114c4a18e68d931c370c7ba9a07ee23d341bd3583bf183981",
+      "format": "zip",
+      "notarized": false
+    }
+  }
+}
