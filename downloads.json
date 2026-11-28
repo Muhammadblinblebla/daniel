@@ -1,34 +1,34 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "platforms": {
     "macArm": {
-      "version": "0.1.5",
-      "url": "https://github.com/Muhammadblinblebla/daniel/releases/download/v0.1.5/Daniel-0.1.5-mac-arm64.dmg",
-      "fileName": "Daniel-0.1.5-mac-arm64.dmg",
-      "sizeBytes": 128106890,
-      "sha256": "f667219c8d7df2271609d6cb0932c456ad2573e2cea423b7fcb9d0a55150934f",
+      "version": "0.1.6",
+      "url": "https://github.com/Muhammadblinblebla/daniel/releases/download/v0.1.6/Daniel-0.1.6-mac-arm64.dmg",
+      "fileName": "Daniel-0.1.6-mac-arm64.dmg",
+      "sizeBytes": 128107807,
+      "sha256": "bba0c52b64f135f7ba6ad211cec9ab9591eb5f7b1cdbbe7fd59d055d73818874",
       "format": "dmg",
       "notarized": false,
       "signature": "ad-hoc",
       "signatureVerified": true
     },
     "macIntel": {
-      "version": "0.1.5",
-      "url": "https://github.com/Muhammadblinblebla/daniel/releases/download/v0.1.5/Daniel-0.1.5-mac-x64.dmg",
-      "fileName": "Daniel-0.1.5-mac-x64.dmg",
-      "sizeBytes": 134142089,
-      "sha256": "5da954dfeed29dc034b01aeae9c30abf550303a451e6ebbbab298ce7db716c83",
+      "version": "0.1.6",
+      "url": "https://github.com/Muhammadblinblebla/daniel/releases/download/v0.1.6/Daniel-0.1.6-mac-x64.dmg",
+      "fileName": "Daniel-0.1.6-mac-x64.dmg",
+      "sizeBytes": 134142213,
+      "sha256": "acdd67b038338fceab0c40b56b9af1a9b6dcdc7249f91d5cf297a9c487eddc53",
       "format": "dmg",
       "notarized": false,
       "signature": "ad-hoc",
       "signatureVerified": true
     },
     "windows": {
-      "version": "0.1.5",
-      "url": "https://github.com/Muhammadblinblebla/daniel/releases/download/v0.1.5/Daniel-0.1.5-windows-x64-setup.exe",
-      "fileName": "Daniel-0.1.5-windows-x64-setup.exe",
-      "sizeBytes": 126250165,
-      "sha256": "a3bdbc5c6cece562ca1e1a2957d4ebff08255549a2029cd67e6e9ab1c2471185",
+      "version": "0.1.6",
+      "url": "https://github.com/Muhammadblinblebla/daniel/releases/download/v0.1.6/Daniel-0.1.6-windows-x64-setup.exe",
+      "fileName": "Daniel-0.1.6-windows-x64-setup.exe",
+      "sizeBytes": 126250029,
+      "sha256": "5a41abd7dc18a7d5135803d97a763d0eb75274fedff97ec7d55a0795bac80312",
       "format": "exe",
       "signed": false
     }
